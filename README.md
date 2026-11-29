@@ -51,6 +51,11 @@ Pay only for what you use. A strong match (fit 4 or 5) costs 2 credits with its 
 
 **Already have an API key?** Set `GROWTHROUTER_API_KEY` in your environment before starting Claude Code; it wins over the saved sign-in. Revoke keys any time under [API keys](https://app.growthrouter.dev/#/keys).
 
+## Two versions in this repo
+
+- The root plugin (what the commands above install) signs you in through the browser with a small Node script.
+- `directory/growthrouter` is the version for Anthropic's plugin directory: no scripts; Claude Code asks for your API key at install and keeps it in your system's secure store.
+
 ## Help
 
 - App: https://app.growthrouter.dev

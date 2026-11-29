@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "growthrouter": {
+      "type": "http",
+      "url": "https://app.growthrouter.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

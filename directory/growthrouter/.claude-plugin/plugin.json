@@ -1,0 +1,33 @@
+{
+  "name": "growthrouter",
+  "displayName": "GrowthRouter",
+  "version": "0.1.0",
+  "description": "Find people on Reddit, X, Hacker News, YouTube, forums and Google who are asking for what you built, and draft a reply in your voice. You send it; GrowthRouter never posts or sends for you.",
+  "author": {
+    "name": "Thoufeek Baber",
+    "url": "https://growthrouter.dev"
+  },
+  "homepage": "https://growthrouter.dev",
+  "repository": "https://github.com/thoufeekx/growthrouter-plugin",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "leads",
+    "growth",
+    "reddit",
+    "launch",
+    "mcp",
+    "founders"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://growthrouter.dev/privacy",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "GrowthRouter API key",
+      "description": "Create one at https://app.growthrouter.dev/#/keys (sign in, click New key, copy the key that starts with gr_). It is stored in your system's secure store.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
