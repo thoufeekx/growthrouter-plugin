@@ -1,0 +1,13 @@
+{
+  "name": "growthrouter",
+  "owner": { "name": "Thoufeek Baber", "url": "https://growthrouter.dev" },
+  "metadata": { "description": "GrowthRouter for Claude Code: find people asking for what you built and draft replies you send yourself." },
+  "plugins": [
+    {
+      "name": "growthrouter",
+      "source": "./",
+      "description": "Find people asking for what you built and draft a reply in your voice. You send it.",
+      "category": "marketing"
+    }
+  ]
+}

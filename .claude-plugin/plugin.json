@@ -1,0 +1,24 @@
+{
+  "name": "growthrouter",
+  "displayName": "GrowthRouter",
+  "version": "0.1.0",
+  "description": "Find people on Reddit, X, Hacker News, YouTube, forums and Google who are asking for what you built, and draft a reply in your voice. You send it; GrowthRouter never posts or sends for you.",
+  "author": {
+    "name": "Thoufeek Baber",
+    "url": "https://growthrouter.dev"
+  },
+  "homepage": "https://growthrouter.dev",
+  "repository": "https://github.com/thoufeekx/growthrouter-plugin",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "leads",
+    "growth",
+    "reddit",
+    "launch",
+    "mcp",
+    "founders"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://growthrouter.dev/privacy"
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "growthrouter": {
+      "type": "http",
+      "url": "${GROWTHROUTER_URL:-https://app.growthrouter.dev}/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/auth.mjs\" headers"
+    }
+  }
+}
