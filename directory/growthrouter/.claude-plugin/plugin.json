@@ -29,5 +29,8 @@
       "sensitive": true,
       "required": true
     }
-  }
+  },
+  "termsOfServiceUrl": "https://growthrouter.dev/terms",
+  "supportUrl": "https://github.com/thoufeekx/growthrouter-plugin/issues",
+  "documentationUrl": "https://growthrouter.dev/docs/"
 }

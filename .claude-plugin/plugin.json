@@ -20,5 +20,8 @@
     "founders"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://growthrouter.dev/privacy"
+  "privacyPolicyUrl": "https://growthrouter.dev/privacy",
+  "termsOfServiceUrl": "https://growthrouter.dev/terms",
+  "supportUrl": "https://github.com/thoufeekx/growthrouter-plugin/issues",
+  "documentationUrl": "https://growthrouter.dev/docs/"
 }
